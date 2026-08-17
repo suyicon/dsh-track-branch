@@ -3,6 +3,7 @@
 English | [中文](README.zh.md)
 
 A hot-pluggable DeepSeek Harness (DSH) web GUI plugin that adds git-like rollback/restore to the official Trajectory tab **without touching its UI**: a DOM-level injector attaches a per-row action column to the shipped ledger (self-healing under virtualization). Rolling back to a node creates a numbered master tree (master1, master2, ...) holding that node's file state; restoring returns the workspace to the main tree (the trajectory head state).
+<img width="1251" height="321" alt="daed1c652737f735e08a3ec56598915a" src="https://github.com/user-attachments/assets/33830188-4dd1-4901-9aac-e0e3b4c15579" />
 
 ## Features
 
