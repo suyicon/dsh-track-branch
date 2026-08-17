@@ -3,6 +3,7 @@
 [English](README.md) | 中文
 
 可热插拔的 DeepSeek Harness (DSH) Web GUI 插件：为官方「轨迹」标签页增加 git 式回滚/恢复，**不改动官方 UI**——通过 DOM 级注入器在官方台账每行附加操作列（虚拟滚动下自愈）。回滚到某节点会创建编号的 master 树（master1、master2、……）保存该节点的文件状态；恢复则把工作区带回 main 树（轨迹最新状态）。
+<img width="1251" height="321" alt="daed1c652737f735e08a3ec56598915a" src="https://github.com/user-attachments/assets/c87b8a53-6c64-4c47-a1a8-67d4c392dc46" />
 
 ## 功能
 
