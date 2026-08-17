@@ -1,0 +1,57 @@
+/** `branch` namespace dictionaries (DOM-injected trajectory actions). */
+export declare const zh: {
+    'action.rollback': string;
+    'action.restore': string;
+    'tree.current': string;
+    'tree.main': string;
+    'tree.alreadyOn': string;
+    'modal.rollbackTitle': string;
+    'modal.restoreTitle': string;
+    'modal.restoreNode': string;
+    'modal.subtitle': string;
+    'modal.skipped': string;
+    'modal.loading': string;
+    'modal.confirmRollback': string;
+    'modal.confirmRestore': string;
+    'modal.cancel': string;
+    'modal.close': string;
+    'change.write': string;
+    'change.create': string;
+    'change.delete': string;
+    'change.unchanged': string;
+    'apply.done': string;
+    'apply.failed': string;
+    'apply.error': string;
+    'apply.noWorkspace': string;
+    'apply.noChanges': string;
+    'apply.partial': string;
+};
+export type BranchKey = keyof typeof zh;
+export declare const en: {
+    'action.rollback': string;
+    'action.restore': string;
+    'tree.current': string;
+    'tree.main': string;
+    'tree.alreadyOn': string;
+    'modal.rollbackTitle': string;
+    'modal.restoreTitle': string;
+    'modal.restoreNode': string;
+    'modal.subtitle': string;
+    'modal.skipped': string;
+    'modal.loading': string;
+    'modal.confirmRollback': string;
+    'modal.confirmRestore': string;
+    'modal.cancel': string;
+    'modal.close': string;
+    'change.write': string;
+    'change.create': string;
+    'change.delete': string;
+    'change.unchanged': string;
+    'apply.done': string;
+    'apply.failed': string;
+    'apply.error': string;
+    'apply.noWorkspace': string;
+    'apply.noChanges': string;
+    'apply.partial': string;
+};
+//# sourceMappingURL=locales.d.ts.map

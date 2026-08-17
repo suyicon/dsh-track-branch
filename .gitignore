@@ -1,0 +1,12 @@
+# 依赖与构建产物
+node_modules/
+
+# TypeScript 构建增量文件
+*.tsbuildinfo
+
+# npm 认证配置（含令牌引用，禁止提交）
+.npmrc
+
+# 日志与本地工具
+*.log
+.DS_Store
